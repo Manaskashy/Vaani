@@ -1,0 +1,26 @@
+[
+  {
+    "id": "user_demo_123",
+    "name": "Vaani Demo User",
+    "email": "demo@vaani.ai",
+    "salt": "3efc4fceb3fe2d600f1d0342d24c9e27",
+    "passwordHash": "6aa177ed4a45c3208f030eaeddce2e7dece43abf4f55ca4a311d35a637779997",
+    "tokens": [
+      "3913734f451f205070d46181705ea4b340eccbc6840c547a5d34e63dcbb34dc9",
+      "ee76096510d9a17a09bdcfde8ccde4e96c614dec2eee8d6ff2a057bdaed1aeb5",
+      "a74dac1941c75457c78dbda5a708c9f651d30da9fdb00d006bf084276fd107ba",
+      "6864a09a129c84461455807cb0f647769d25f67908e08192e30301aff7aef443"
+    ]
+  },
+  {
+    "id": "user_349a4200f4271796",
+    "name": "Manas Kashyap",
+    "email": "manaskashy@gmail.com",
+    "salt": "6bd28b62dd7537013e01d9bfe4f206b5",
+    "passwordHash": "2b67f4306e04c2815e24d18ce13497168635c6ca34480bef0516498b88d40a0a",
+    "tokens": [
+      "5a8174971c2771e90ad1cd54808586e7842c817c827b48ac3b1b74dd731d136f",
+      "8bf84b858bd5b98f19117d2823ba7af310e15a918ac988aa9f81c984627527a1"
+    ]
+  }
+]
